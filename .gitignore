@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# data
+data/*
+model_auto/*
+model_not/*
+test/*
+*.DS_Store
